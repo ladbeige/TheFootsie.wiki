@@ -1,4 +1,4 @@
-Welcome to the TheFootsie wiki!
+Welcome to The Footsie – Five Steps Ahead
 
 
 Building your Footsie:
