@@ -7,7 +7,7 @@ Hope you enjoy your Footsie and all its touch and toe goodness.
 .
 .
 
-Build > click there > like over there >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Build > click there > like over there >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 
 Coding the switches: POG : 
